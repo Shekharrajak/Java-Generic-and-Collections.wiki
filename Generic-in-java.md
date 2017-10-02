@@ -95,3 +95,9 @@ public static <T> T identical(T source){
 In short <? extends T> and <? super T> represent bounded wildcards while <?> represent an unbounded wildcard in generics
 
 Type can be upper bounded by using `<? extends T>`` where all Types must be sub-class of T or lower bounded using `<? super T>` where all Types required to be the super class of T, here T represent the lower bound. Single` <?> ` is called an unbounded wildcard in generic and it can represent any type, similar to Object in Java. For example ` List<?>` can represent any List e.g. `List<String> `or `List<Integer>` its provides highest level of flexibility on passing method argument.
+
+#### Advantages of bound 
+
+* One of the important benefits of using bounded wildcard is that it not only restrict the number of Types can be passed to any method as an argument it also provides access to methods declared  by bound. for example TreeMap(Comparator<? super K> comparator) allows access to compare() method of Comparator in Java.
+
+* Bounded wildcards allow you to write methods which can operate on Collection of Type as well as Collection of Type subclasses.
