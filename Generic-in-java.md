@@ -15,6 +15,8 @@ For example, HashSet of String will only contain String object and if you try to
 
 * Java compiler guarantees type-safety and flag any type-safety relate error during compilation.
 
+* No Casting
+
 
 ### Rules and Examples of Generics in Java
 
