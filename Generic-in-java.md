@@ -3,3 +3,8 @@ Welcome to the Java-Generic-and-Collections wiki!
 * java 5  in 2004
 
 * hey were designed to extend Java's type system to allow “a type or method to operate on objects of various types while providing compile-time type safety
+
+
+### What is Generics in Java
+
+Generic in Java is added to provide compile time type-safety of code and removing risk of ClassCastException at runtime which was quite frequent error in Java code, for those who doesn’t know what is type-safety at compile time, it’s just a check by compiler that correct Type is used in correct place and there should not be any ClassCastException.
