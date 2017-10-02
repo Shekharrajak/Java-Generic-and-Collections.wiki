@@ -15,4 +15,74 @@ For example, HashSet of String will only contain String object and if you try to
 
 * Java compiler guarantees type-safety and flag any type-safety relate error during compilation.
 
+
+### Rules and Examples of Generics in Java
+
 * 
+
+```
+Set setOfRawType = new HashSet<String>();
+setOfRawType = new HashSet<Integer>();
+```
+
+* 
+```
+Set<Object> setOfAnyType = new HashSet<Object>();
+setOfAnyType.add("abc"); //legal
+setOfAnyType.add(new Float(3.0f)); //legal - <Object> can accept any type
+```
+
+* 
+
+```
+Set<?> setOfUnknownType = new LinkedHashSet<String>();
+setOfUnknownType = new LinkedHashSet<Integer>();
+```
+
+* 
+
+```
+Set<String> setOfString = new HashSet<String>(); //valid in Generics
+setOfString = new LinkedHashSet<String>(); // Ok
+
+```
+
+* 
+```
+Set<Object> SetOfObject = new HashSet<String>(); //compiler error - incompatible type
+
+```
+
+*
+
+```
+Set<? extends Number> setOfAllSubTypeOfNumber = new HashSet<Integer>(); //legal - Integer extends Number
+setOfAllSubTypeOfNumber = new HashSet<Float>(); //legal - because Float extends Number
+```
+
+* 
+
+```
+Set<? super TreeMap> setOfAllSuperTypeOfTreeMap = new LinkedHashSet<TreeMap>(); //legal because TreeMap is superType of itself
+
+setOfAllSuperTypeOfTreeMap = new HashSet<SortedMap>(); //legal because SorteMap is super class of TreeMap
+setOfAllSuperTypeOfTreeMap = new LinkedHashSet<Map>(); //legal since Map is super type of TreeMap
+
+```
+
+* 
+
+```
+List.class //legal
+List<String>.class  //illegal
+```
+
+* If you are writing Generics method then you need to declare type parameters in method signature between method modifiers and return type as shown in below Java Generics example :
+
+```
+public static <T> T identical(T source){
+        return source;
+ }
+```
+
+[[https://3.bp.blogspot.com/-hO7Vfq3u01w/VvU-2SHII5I/AAAAAAAAFYo/9V4lj9TH4EQutdqxvplxHa3Tc8UKtEFqA/s400/Generics%2BInheritance%2BJava.png]]
