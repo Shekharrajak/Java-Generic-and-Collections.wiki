@@ -88,3 +88,10 @@ public static <T> T identical(T source){
 ```
 
 [[https://3.bp.blogspot.com/-hO7Vfq3u01w/VvU-2SHII5I/AAAAAAAAFYo/9V4lj9TH4EQutdqxvplxHa3Tc8UKtEFqA/s400/Generics%2BInheritance%2BJava.png]]
+
+
+### Bounded and unbounded wildcards in Generics
+
+In short <? extends T> and <? super T> represent bounded wildcards while <?> represent an unbounded wildcard in generics
+
+Type can be upper bounded by using `<? extends T>`` where all Types must be sub-class of T or lower bounded using `<? super T>` where all Types required to be the super class of T, here T represent the lower bound. Single` <?> ` is called an unbounded wildcard in generic and it can represent any type, similar to Object in Java. For example ` List<?>` can represent any List e.g. `List<String> `or `List<Integer>` its provides highest level of flexibility on passing method argument.
