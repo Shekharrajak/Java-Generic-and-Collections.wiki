@@ -1,5 +1,7 @@
 Welcome to the Java-Generic-and-Collections wiki!
 
+**It would be nice if we could write a single sort method that could sort the elements in an Integer array, a String array, or an array of any type that supports ordering.**
+
 * java 5  in 2004
 
 * hey were designed to extend Java's type system to allow “a type or method to operate on objects of various types while providing compile-time type safety
